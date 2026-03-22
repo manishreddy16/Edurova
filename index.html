@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eduvora - Home</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="icon">
+            <h2 class="logo">Eduvora</h2>
+        </div>
+
+        <div class="menu">
+            <ul>
+                <li><a href="index.html" class="details active">Home</a></li>
+                <li><a href="about.html" class="details">About</a></li>
+                <li><a href="courses.html" class="details">Courses</a></li>
+                <li><a href="register.html" class="details">Register</a></li>
+                <li><a href="contact.html" class="details">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-action">
+            <div class="nav-search">
+                <input type="text" placeholder="Search courses...">
+                <button>Search</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- HERO SECTION -->
+    <div class="content hero-split">
+
+        <!-- LEFT -->
+        <div class="hero-left">
+
+            <h1><span>Eduvora</span> – Empowering Future-Ready Skills</h1>
+
+            <p class="par">
+                Eduvora is a next-generation e-learning platform focused on equipping learners 
+                with in-demand skills across technology, business, and innovation domains. 
+                Learn smarter, faster, and build a career that stands out.
+            </p>
+
+            <div class="hero-sections-row">
+
+                <!-- ABOUT -->
+                <div class="content-section">
+                    <h2>About Eduvora</h2>
+                    <p>
+                        At Eduvora, we are committed to transforming education through practical, 
+                        industry-driven learning. Our platform bridges the gap between academic 
+                        knowledge and real-world skills, enabling learners to thrive in a 
+                        competitive digital era.
+                    </p>
+                    <button class="cn"><a href="about.html">Learn More</a></button>
+                </div>
+
+                <!-- OFFER -->
+                <div class="content-section">
+                    <h2>What We Offer</h2>
+                    <ul>
+                        <li>Industry-aligned curriculum</li>
+                        <li>Hands-on project-based learning</li>
+                        <li>Mentorship from experienced professionals</li>
+                        <li>Globally recognized certifications</li>
+                    </ul>
+                    <button class="cn"><a href="courses.html">Explore Courses</a></button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- RIGHT LOGIN -->
+        <div class="hero-right">
+
+            <div class="form hero-login-form">
+                <h2>Welcome Back</h2>
+
+                <input type="email" id="login-email" placeholder="Enter Email Here">
+                <input type="password" id="login-password" placeholder="Enter Password Here">
+
+                <button class="btnn" onclick="validateLogin()">Login</button>
+
+                <p class="link">
+                    New to Eduvora?<br>
+                    <a href="register.html" style="color: #ff7200; font-weight: bold;">
+                        Create an account
+                    </a>
+                </p>
+
+                <p class="liw">Or continue with</p>
+
+                <div class="icons">
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-left">
+            <h2>Eduvora</h2>
+            <p>
+                Eduvora is a modern e-learning platform designed to empower learners 
+                with practical skills, industry knowledge, and career-ready expertise.
+            </p>
+        </div>
+
+        <div class="footer-right">
+            <h2>Support</h2>
+            <p>Email: support@eduvora.com</p>
+            <p>Phone: +91 9392740228</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
